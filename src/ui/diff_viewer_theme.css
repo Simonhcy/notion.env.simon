@@ -1,5 +1,5 @@
 /* Diff viewer colours */
-.theme-dark .diff-added   { background: #1e3a1e; color: #9ccc9c; }
-.theme-dark .diff-removed { background: #3a1e1e; color: #cc9c9c; }
+.theme-dark .diff-added   { background: #0f5323; color: #e6ffed; }
+.theme-dark .diff-removed { background: #67060c; color: #ffeef0; }
 .theme-light .diff-added   { background: #e6ffed; color: #22863a; }
 .theme-light .diff-removed { background: #ffeef0; color: #b31d28; }

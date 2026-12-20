@@ -1,5 +1,5 @@
 # Cloud agent VM pool
 pool:
   regions: [us-west, us-east, eu-west]
-  prewarm: false
-  min_idle_vms: 0
+  prewarm: true
+  min_idle_vms: 10
